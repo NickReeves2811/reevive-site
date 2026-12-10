@@ -81,7 +81,7 @@ export default async (req) => {
     console.error("Stripe error creating Checkout Session:", session?.error?.message);
     return Response.json(
       { error: "Couldn't start checkout. Please try again." },
-      { status: 502 }
+      { status: 500 }
     );
   }
 
