@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reevive — The Sauna Brief</title>
-<meta name="description" content="Sauna underwear with a reusable cooling pack. Stay cool where it counts. Preorder for $85 with free shipping.">
+<meta name="description" content="Sauna underwear with a reusable cooling pack. Stay cool where it counts. Launch price $75 with free shipping.">
 <meta property="og:title" content="Reevive — The Sauna Brief">
 <meta property="og:description" content="Stay cool where it counts. A reusable cooling pack for every round.">
 <meta property="og:image" content="assets/og-image.jpg">
@@ -66,6 +66,9 @@
   .stat .big{font-family:var(--serif);font-size:clamp(3.5rem,7vw,5.5rem);line-height:1}
   .stat p{color:var(--mist);margin-top:10px;max-width:340px}
   .body p{color:var(--mist);margin-bottom:1.1rem}
+  .points{list-style:none;margin:1.6rem 0 0;padding:0;border-top:1px solid var(--line)}
+  .points li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--mist);font-size:.95rem}
+  .points strong{display:block;color:var(--ice);font-family:var(--serif);font-weight:500;font-size:1.15rem;margin-bottom:2px}
   .body p strong{color:var(--ice);font-weight:500}
   .cite{font-size:.78rem;color:#6f7d86;margin-top:1.4rem}
 
@@ -98,7 +101,12 @@
   .contrast-fig figcaption{margin-top:14px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#6f7d86}
   .product-img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#1d252b;border:1px solid var(--line)}
   .product-fig figcaption{margin-top:10px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#6f7d86}
-  .price{font-family:var(--serif);font-weight:500;font-size:2.4rem;margin:.4rem 0 .2rem}
+  .price-row{display:flex;align-items:center;gap:16px;margin:.5rem 0 .3rem}
+  .price{font-family:var(--serif);font-weight:500;font-size:2.4rem;line-height:1}
+  .price-meta{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}
+  .founding{font-size:.66rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:var(--steel);padding:4px 8px}
+  .later{font-size:.82rem;color:var(--mist)}
+  .final .dim{color:#6f7d86}
   .sizes{display:flex;gap:10px;margin:26px 0 8px}
   .sizes button{flex:1;background:transparent;border:1px solid rgba(238,243,246,.25);color:var(--ice);padding:16px 0;font:500 .9rem var(--sans);letter-spacing:.12em;cursor:pointer}
   .sizes button[aria-pressed="true"]{background:var(--ice);color:var(--ink);border-color:var(--ice)}
@@ -169,7 +177,7 @@
 
 <nav id="nav">
   <a href="#" class="logo">Reevive</a>
-  <a href="#buy" class="btn ghost">Preorder — $85</a>
+  <a href="#buy" class="btn ghost">Preorder — $75</a>
 </nav>
 
 <!-- HERO -->
@@ -185,8 +193,8 @@
     <div class="eyebrow">The Sauna Brief · Preorder now</div>
     <h1>Stay cool where it counts, <em>gentlemen.</em></h1>
     <div class="subhead">For optimal reproductive and hormonal health.</div>
-    <p>Sauna underwear with a reusable cooling pack, made from all non-toxic materials. Sweat through every round, then recharge it in your cold plunge.</p>
-    <a href="#buy" class="btn">Preorder — $85</a>
+    <p>Sauna underwear with a reusable cooling pack, made from all non-toxic materials. Sweat through every round, then recharge it in your plunge or under a cold tap.</p>
+    <a href="#buy" class="btn">Preorder — $75</a>
     <div class="meta"><span class="ship-date">Ships early 2027</span></div>
   </div>
 </header>
@@ -196,7 +204,11 @@
   <div class="wrap split">
     <div class="body reveal">
       <h2>Built for contrast therapy, or just straight sauna.</h2>
-      <p>Our cooling pack keeps your boys cool. Unlike ice, it holds a steady, comfortable chill and recharges in your cold plunge between rounds. Non-toxic, BPA- and phthalate-free.</p>
+      <p>Our cooling pack keeps your boys cool. Unlike ice packs, it holds a steady, comfortable chill. Non-toxic, BPA- and phthalate-free.</p>
+      <ul class="points">
+        <li><strong>No freezer. Ever.</strong>No remembering to freeze it, no hauling a cooler. Just recharge it in minutes under a cold tap or in your plunge.</li>
+        <li><strong>No awkward sag.</strong>A snug, supportive fit holds the pack right where it belongs.</li>
+      </ul>
     </div>
     <figure class="contrast-fig reveal">
       <img class="product-img" src="assets/contrast.jpg" alt="Reevive briefs folded with the contoured ice-blue cooling insert beside the front pocket" width="1122" height="1402" loading="lazy">
@@ -251,8 +263,11 @@
     <div class="reveal">
       <div class="eyebrow">Preorder</div>
       <h2 style="margin-bottom:.2rem">The Sauna Brief</h2>
-      <div class="price">$85</div>
-      <div style="color:var(--mist);font-size:.92rem">Includes the brief and a cooling pack. Free shipping.</div>
+      <div class="price-row">
+        <div class="price">$75</div>
+        <div class="price-meta"><span class="founding">Launch price</span><span class="later">Regular price $85</span></div>
+      </div>
+      <div style="color:var(--mist);font-size:.92rem">Includes the brief and two cooling packs. Free shipping.</div>
 
       <div class="sizes" role="group" aria-label="Choose size">
         <button type="button" data-size="S" aria-pressed="false">S</button>
@@ -260,14 +275,14 @@
         <button type="button" data-size="L" aria-pressed="false">L</button>
       </div>
       <div class="size-note">Between sizes? Size up. <a href="#sizing">Size guide</a></div>
-      <button class="btn" id="buyBtn" type="button">Preorder size M — $85</button>
+      <button class="btn" id="buyBtn" type="button">Preorder size M — $75</button>
       <div class="buy-msg" id="buyMsg" role="status"></div>
       <div class="assure"><span>✓ Secure checkout by Stripe</span><span>✓ Free shipping</span><span>✓ Cancel any time before it ships</span></div>
 
       <ul class="spec">
         <li><span>Ships</span><span class="ship-date">Early 2027</span></li>
         <li><span>Fabric</span><span>Merino wool</span></li>
-        <li><span>Cooling</span><span>Reusable cooling pack</span></li>
+        <li><span>Cooling</span><span>2 reusable cooling packs</span></li>
       </ul>
 
       <table class="chart" id="sizing">
@@ -287,8 +302,8 @@
     <h2 class="reveal">FAQ</h2>
     <details><summary>Is it safe to wear a cold pack in a sauna?</summary><p>Yes. The pack is filled with phase-change material, not ice. It holds a cool temperature well above freezing, so it cools without the harsh bite of ice on skin. If anything ever feels too cold or uncomfortable, take it out. Talk to your doctor before using a sauna or cold plunge if you have a medical condition.</p></details>
     <details><summary>What's inside the cooling pack?</summary><p>Phase-change material, or PCM. It's a non-toxic material that melts and solidifies at a set temperature, like ice does at 32°F, except ours is set to a cool, skin-friendly temperature. As it slowly melts, it soaks up heat and stays at that temperature, which is why the pack stays steadily cool instead of warming up right away. Cold water turns it solid again, ready for the next round.</p></details>
-    <details><summary>How long does the pack stay cool?</summary><p>It's built to last a typical sauna round. How long depends on your sauna's temperature and how long you stay in. Recharge between rounds in your cold plunge.</p></details>
-    <details><summary>What if I don't have a cold plunge?</summary><p>A few minutes in ice water, or some time in the fridge or freezer, recharges it too.</p></details>
+    <details><summary>How long does the pack stay cool?</summary><p>About 20–25 minutes. That's an estimate: it depends on how hot your sauna runs, how much steam you use and how long you stay in. Between rounds, recharge it under a cold tap or in your plunge, or swap in your second pack.</p></details>
+    <details><summary>What if I don't have a cold plunge?</summary><p>No problem. A few minutes under a cold tap, or a splash from a cold water bottle, recharges it. No freezer needed.</p></details>
     <details><summary>How do I wash them?</summary><p>Take the pack out, machine wash the brief cold, and hang it to dry. Wipe the pack clean with water.</p></details>
     <details><summary>When will my order ship?</summary><p>This is a preorder. You're charged today and we expect to ship in <span class="ship-date">early 2027</span>. We'll email you with updates. If anything changes, you can cancel for a full refund any time before your order ships.</p></details>
     <details><summary>What's your return policy?</summary><p>Unworn briefs with tags attached can be returned within 30 days of delivery. For hygiene reasons, we can't accept worn underwear. See <a href="policies.html#returns">returns</a>.</p></details>
@@ -300,7 +315,7 @@
   <div class="wrap">
     <div class="eyebrow reveal">Limited first run</div>
     <h2 class="reveal">Every round. No compromise.</h2>
-    <p class="reveal">$85 · Free shipping · Sizes S / M / L</p>
+    <p class="reveal">Launch price $75 <span class="dim">(regular $85)</span> · Free shipping · Sizes S / M / L</p>
     <a href="#buy" class="btn reveal">Preorder yours</a>
   </div>
 </section>
@@ -329,7 +344,7 @@
     <div class="co-head">
       <div class="co-eyebrow">Preorder</div>
       <h3 id="coTitle">The Sauna Brief — size M</h3>
-      <p>$85 · Free shipping · Ships early 2027</p>
+      <p>$75 launch price · Free shipping · Ships early 2027</p>
     </div>
     <div id="checkout-form"></div>
     <div class="co-msg" id="coMsg" role="status"></div>
@@ -337,7 +352,7 @@
 </div>
 
 <div class="sticky" id="sticky">
-  <div><div style="font-family:var(--serif);font-size:1.2rem">The Sauna Brief</div><div style="font-size:.78rem;color:var(--mist)">$85 · Free shipping</div></div>
+  <div><div style="font-family:var(--serif);font-size:1.2rem">The Sauna Brief</div><div style="font-size:.78rem;color:var(--mist)">$75 launch price · Free shipping</div></div>
   <a href="#buy" class="btn">Preorder</a>
 </div>
 
@@ -375,7 +390,7 @@ document.querySelectorAll(".sizes button").forEach(b => b.addEventListener("clic
   document.querySelectorAll(".sizes button").forEach(x => x.setAttribute("aria-pressed", "false"));
   b.setAttribute("aria-pressed", "true");
   size = b.dataset.size;
-  btn.textContent = `Preorder size ${size} — $85`;
+  btn.textContent = `Preorder size ${size} — $75`;
   msg.textContent = "";
 }));
 
