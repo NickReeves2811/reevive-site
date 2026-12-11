@@ -366,7 +366,7 @@ const STRIPE_PUBLISHABLE_KEY = "pk_live_51UksjF3hEhXjP8OZbWikro8WlbBBgzNtZef2OgY
 // Optional fallback: Stripe Payment Link URLs, used only if the key above is empty.
 const STRIPE_LINKS = { S: "", M: "", L: "" };
 
-// Checkout look, as configured in Stripe's Checkout Studio
+// Checkout look (matches the site). Keep in sync with Stripe's Checkout Studio settings.
 const CHECKOUT_APPEARANCE = {
   theme: "stripe",
   labels: "auto",
@@ -375,10 +375,10 @@ const CHECKOUT_APPEARANCE = {
     borderRadius: "4px",
     colorBackground: "#ffffff",
     colorDanger: "#df1b41",
-    colorPrimary: "#91d5ff",
+    colorPrimary: "#0b0d0f",
     colorSuccess: "#00c853",
-    colorText: "#30313d",
-    fontFamily: "Be Vietnam Pro",
+    colorText: "#0b0d0f",
+    fontFamily: "Inter",
     fontSizeBase: "16px",
     spacingUnit: "4px"
   }
