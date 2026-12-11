@@ -15,9 +15,9 @@ The following values are placeholders and must be updated before going live.
 |-------|--------------|-------------|
 | `STRIPE_PUBLISHABLE_KEY` in `public/index.html` | `""` (empty) | Your publishable key (`pk_test_...` while testing, `pk_live_...` at launch). Safe to put in the page. |
 | `STRIPE_SECRET_KEY` (Netlify env var) | not set | A **restricted** key (`rk_...`) with **write** permission for **Checkout Sessions** only. Never paste it into a file or a chat. |
-| `STRIPE_PRICE_S` (Netlify env var) | not set | Price ID for size S (`price_...`) from Stripe → Product catalog. |
-| `STRIPE_PRICE_M` (Netlify env var) | not set | Price ID for size M. |
-| `STRIPE_PRICE_L` (Netlify env var) | not set | Price ID for size L. |
+| `STRIPE_LAUNCH_PRICE_S` (Netlify env var) | not set | Price ID for size S (`price_...`) from Stripe → Product catalog. |
+| `STRIPE_LAUNCH_PRICE_M` (Netlify env var) | not set | Price ID for size M. |
+| `STRIPE_LAUNCH_PRICE_L` (Netlify env var) | not set | Price ID for size L. |
 | `STRIPE_WEBHOOK_SECRET` (Netlify env var) | not set | Signing secret (`whsec_...`) from the webhook endpoint you create in step 5. |
 | `mode` | `payment` | Already correct for a one-time preorder. No change needed. |
 | `return_url` | `{your site}/thanks.html?session_id={CHECKOUT_SESSION_ID}` | Set automatically from Netlify's site URL. No change needed. |
@@ -60,7 +60,7 @@ Stripe → **Developers → API keys → Create restricted key**. Give it **Writ
 
 ### 3. Add environment variables in Netlify
 Netlify → your site → **Site configuration → Environment variables** → add:
-`STRIPE_SECRET_KEY`, `STRIPE_PRICE_S`, `STRIPE_PRICE_M`, `STRIPE_PRICE_L`, `STRIPE_WEBHOOK_SECRET`.
+`STRIPE_SECRET_KEY`, `STRIPE_LAUNCH_PRICE_S`, `STRIPE_LAUNCH_PRICE_M`, `STRIPE_LAUNCH_PRICE_L`, `STRIPE_WEBHOOK_SECRET`.
 Mark the secret key and webhook secret as **secret** values if Netlify offers that option.
 
 ### 4. Add your publishable key

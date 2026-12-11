@@ -4,9 +4,10 @@
 //
 // Required Netlify environment variables (Site configuration → Environment variables):
 //   STRIPE_SECRET_KEY   restricted key (rk_...) with write access to Checkout Sessions
-//   STRIPE_PRICE_S      Price ID for size S (price_...)
-//   STRIPE_PRICE_M      Price ID for size M
-//   STRIPE_PRICE_L      Price ID for size L
+//   STRIPE_LAUNCH_PRICE_S  Price ID for size S (price_...)
+//   STRIPE_LAUNCH_PRICE_M  Price ID for size M
+//   STRIPE_LAUNCH_PRICE_L  Price ID for size L
+//   (STRIPE_PRICE_S / _M / _L are also accepted as a fallback.)
 
 const STRIPE_API_VERSION = "2026-03-25.dahlia";
 
@@ -16,10 +17,11 @@ export default async (req) => {
   }
 
   const secretKey = process.env.STRIPE_SECRET_KEY;
+  // Launch-price variables take priority; the original names still work as a fallback.
   const prices = {
-    S: process.env.STRIPE_PRICE_S,
-    M: process.env.STRIPE_PRICE_M,
-    L: process.env.STRIPE_PRICE_L,
+    S: process.env.STRIPE_LAUNCH_PRICE_S || process.env.STRIPE_PRICE_S,
+    M: process.env.STRIPE_LAUNCH_PRICE_M || process.env.STRIPE_PRICE_M,
+    L: process.env.STRIPE_LAUNCH_PRICE_L || process.env.STRIPE_PRICE_L,
   };
 
   let size;
