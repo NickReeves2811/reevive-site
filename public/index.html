@@ -31,6 +31,9 @@
   /* NAV */
   nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px 28px;transition:background .3s}
   nav.solid{background:rgba(11,13,15,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-right{display:flex;align-items:center;gap:24px}
+  .nav-link{font-size:.76rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ice);opacity:.85;transition:opacity .2s}
+  .nav-link:hover{opacity:1}
   .logo{font-family:var(--serif);font-weight:600;font-size:1.35rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
   .btn{display:inline-block;background:var(--ice);color:var(--ink);border:0;padding:16px 34px;font:500 .82rem/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
   .btn:hover{background:#fff;transform:translateY(-1px)}
@@ -94,6 +97,10 @@
   .more-body ul{margin:0 0 .9rem 1.1rem}
   .more-body li strong{color:var(--ice);font-weight:500}
   .more-body p.cite{font-size:.78rem;color:#6f7d86;margin:0}
+    .about-fig{margin:0;border:1px solid var(--line);overflow:hidden}
+  .about-fig img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+  .about-sign strong{display:block;color:var(--ice);font-family:var(--serif);font-weight:500;font-size:1.4rem;margin-bottom:4px}
+  .about-sign span{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
   .product-fig{margin:0}
   .contrast-fig{margin:0;max-width:460px;justify-self:end;width:100%}
   .temp-slim{margin-top:48px}
@@ -177,7 +184,10 @@
 
 <nav id="nav">
   <a href="#" class="logo">Reevive</a>
-  <a href="#buy" class="btn ghost">Preorder — $75</a>
+  <div class="nav-right">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#buy" class="btn ghost">Preorder — $75</a>
+  </div>
 </nav>
 
 <!-- HERO -->
@@ -291,6 +301,22 @@
         <tr><td>M</td><td>32–35</td><td>81–89</td></tr>
         <tr><td>L</td><td>36–39</td><td>91–99</td></tr>
       </table>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap split">
+    <figure class="about-fig reveal">
+      <img src="assets/founder.jpg" alt="Nick Reeves, founder of Reevive, in front of green mountain ridges" width="1000" height="1250" loading="lazy">
+    </figure>
+    <div class="body reveal">
+      <div class="eyebrow">About</div>
+      <h2>Hi, thanks for being here.</h2>
+      <p>I'm Nick Reeves, I started Reevive because I'm a college student who believes in striving for excellence in faith, family, service to others, and health. The sauna has been part of that as a physical and mental reset, and a place where I've connected with inspiring individuals who I would have never crossed paths with otherwise.</p>
+      <p>When now social media, and AI battle for opinions nonstop- its bigger than underwear that keeps your balls cool- its about slowing down and connecting in a noisy world so we can be at our best to make a difference in it.</p>
+      <p class="about-sign"><strong>Let's get after it.</strong><span>Nick Reeves, Founder</span></p>
     </div>
   </div>
 </section>
