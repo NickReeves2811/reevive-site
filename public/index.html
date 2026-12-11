@@ -378,7 +378,7 @@ const CHECKOUT_APPEARANCE = {
     colorPrimary: "#91d5ff",
     colorSuccess: "#00c853",
     colorText: "#30313d",
-    fontFamily: "Inter",
+    fontFamily: "DM Sans, system-ui, sans-serif",
     fontSizeBase: "16px",
     spacingUnit: "4px"
   }
@@ -439,7 +439,12 @@ async function openCheckout(chosenSize) {
       return json.client_secret;
     });
 
-    const checkout = stripeClient.initCheckoutFormSdk({ clientSecret, appearance: CHECKOUT_APPEARANCE });
+    const checkout = stripeClient.initCheckoutFormSdk({
+      clientSecret,
+      appearance: CHECKOUT_APPEARANCE,
+      // Load the site's font into the Stripe form (it can't see the page's own fonts)
+      fonts: [{ cssSrc: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" }]
+    });
     const form = checkout.createForm({ layout: "expanded" });
     form.mount("#" + mountEl.id);
 
